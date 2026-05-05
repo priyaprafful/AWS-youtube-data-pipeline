@@ -1,0 +1,1 @@
+aws s3 cp CAvideos.csv s3://yt-data-pipeline-bronze-eu-west-3-dev/youtube/raw_statistics/region=ca/
